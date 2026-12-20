@@ -7,6 +7,7 @@
 <p align="center">一个给Codex用的中文写作Skill。把话说短，把意思说清，熟人群里还能接个梗。</p>
 
 <p align="center">
+  <a href="https://github.com/Deer603/KunStyle/releases/tag/V1.0.0"><img src="https://img.shields.io/badge/version-V1.0.0-316649?style=flat-square" alt="KunStyle V1.0.0"></a>
   <a href="kun-style/SKILL.md"><img src="https://img.shields.io/badge/Codex-Skill-181713?style=flat-square" alt="Codex Skill"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--only-7355AA?style=flat-square" alt="GPL-3.0-only"></a>
   <a href="https://github.com/Deer603/KunStyle/stargazers"><img src="https://img.shields.io/github/stars/Deer603/KunStyle?style=flat-square" alt="GitHub Stars"></a>
@@ -17,7 +18,8 @@
   <a href="#快速使用">快速使用</a> ·
   <a href="#手动安装">手动安装</a> ·
   <a href="#五种写法">五种写法</a> ·
-  <a href="https://github.com/Deer603/KunStyle/archive/refs/heads/main.zip">下载源码</a>
+  <a href="https://github.com/Deer603/KunStyle/releases/tag/V1.0.0">发行说明</a> ·
+  <a href="https://github.com/Deer603/KunStyle/releases/download/V1.0.0/KunStyle-1.0.0.zip">下载技能包</a>
 </p>
 
 ## 快速使用
@@ -39,8 +41,8 @@
 
 ## 手动安装
 
-1. [下载main分支源码](https://github.com/Deer603/KunStyle/archive/refs/heads/main.zip)并解压。
-2. 打开解压后的`KunStyle-main`，把里面的`kun-style`文件夹放到`~/.codex/skills/`。如果设置了`CODEX_HOME`，就放到`$CODEX_HOME/skills/`。已有同名文件夹时先备份自定义内容。
+1. [下载KunStyle-1.0.0.zip](https://github.com/Deer603/KunStyle/releases/download/V1.0.0/KunStyle-1.0.0.zip)并解压。如果你下载的是[完整源码](https://github.com/Deer603/KunStyle/archive/refs/heads/main.zip)，打开解压后的项目目录即可找到同一个技能文件夹。
+2. 把`kun-style`文件夹放到`~/.codex/skills/`。如果设置了`CODEX_HOME`，就放到`$CODEX_HOME/skills/`。已有同名文件夹时先备份自定义内容。
 3. 确认安装后的入口是`~/.codex/skills/kun-style/SKILL.md`，同级保留`agents/`、`assets/`和`references/`。打开新会话，用`$kun-style`调用。
 
 ```text

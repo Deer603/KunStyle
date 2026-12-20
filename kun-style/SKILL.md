@@ -1,5 +1,7 @@
 ---
 name: kun-style
+metadata:
+  version: "1.0.0"
 description: 在用户指定KunStyle、困困风格或困教练口吻时，撰写中文聊天回复、评论、解释和长文，或忠实改写已有文字。根据谈话对象、场合和情绪把握反问、拆句和反串。普通写作、单独提及某个流行词、识别真人或冒充他人时不自动启用。
 license: GPL-3.0-only
 ---
